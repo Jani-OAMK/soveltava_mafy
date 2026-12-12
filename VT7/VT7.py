@@ -166,7 +166,5 @@ st.pyplot(fig, alt="Nopeus mittaajan kävelyreitin ajan funktiona")
 #Ajetaan terminaalissa: steamlit run GPS.py
 #ladattava versio ajetaan py -3 -m streamlit run VT7.py
 
-#Streamlit voidaan ajaa myös gitistä
-#   Gitissä datan polku eri, eri eli katso esim gps.csv RAW:na ja ota urli ylös, ja vaihda gps.py:n polku vastaamaan gitin polkua
-# aja cmd:ssä streamlit run [URL] esim streamlit run https://github.com/ilpovirt/Soveltava_matematiikka_ja_fysiikka_ohjelmoinnissa_2026/blob/main/GPS.py
-# tai py -3 -m streamlit run URL
+#Streamlit voidaan ajaa myös GitHubin raw-osoitteesta (blob-osoite palauttaa HTML-sivun).
+#   py -3 -m streamlit run https://raw.githubusercontent.com/Jani-OAMK/soveltava_mafy/refs/heads/main/VT7/VT7.py
