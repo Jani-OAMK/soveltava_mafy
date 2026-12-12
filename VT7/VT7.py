@@ -21,7 +21,9 @@ from pathlib import Path
 st.title("Karttakuva")
 
 base_dir = Path(__file__).resolve().parent
-df = pd.read_csv(base_dir / "GPSData.csv")
+data_file = base_dir / "GPSData.csv"
+data_url = "https://raw.githubusercontent.com/Jani-OAMK/soveltava_mafy/refs/heads/main/VT7/GPSData.csv"
+df = pd.read_csv(data_file if data_file.is_file() else data_url)
 #Rajoitetaan epätarkka data pois
 df = df[df['Horizontal Accuracy (m)'] < 6].reset_index(drop=True)
 lat1 = df['Latitude (°)'].mean()
