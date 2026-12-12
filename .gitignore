@@ -4,3 +4,12 @@ gyro.csv
 gyro.ipynb
 python_kartta.html
 test.ipynb
+
+# Python environments and generated files
+.venv*/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
