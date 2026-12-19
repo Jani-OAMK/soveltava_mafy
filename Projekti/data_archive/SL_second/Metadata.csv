@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,SM-S936B,1797594222529,2026-12-18_11-43-42,Europe/Helsinki,android,1.72,1acce42c-863b-4a99-b90c-78353e2a6223,Accelerometer|Location|Pedometer|Activity|Annotation|TotalAcceleration|AccelerometerUncalibrated,0|0|10|0||0|0,true,37
