@@ -167,4 +167,8 @@ st.pyplot(fig, alt="Nopeus mittaajan kävelyreitin ajan funktiona")
 #ladattava versio ajetaan py -3 -m streamlit run VT7.py
 
 #Streamlit voidaan ajaa myös GitHubin raw-osoitteesta (blob-osoite palauttaa HTML-sivun).
+<<<<<<< Updated upstream
 #   py -3 -m streamlit run https://raw.githubusercontent.com/Jani-OAMK/soveltava_mafy/refs/heads/main/VT7/VT7.py
+=======
+#   py -3 -m streamlit run https://raw.githubusercontent.com/Jani-OAMK/soveltava_mafy/refs/heads/main/VT7/VT7.py
+>>>>>>> Stashed changes
